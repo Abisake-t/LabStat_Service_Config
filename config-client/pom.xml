@@ -24,7 +24,7 @@
 
         <service-dependicies.version>1.0.1</service-dependicies.version>
         <service-client-library.version>1.4.1</service-client-library.version>
-        <jib.version>3.4.3</jib.version>
+        <jib.version>3.4.5</jib.version>
     </properties>
 
     <dependencies>
