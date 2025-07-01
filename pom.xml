@@ -21,7 +21,7 @@
     </modules>
     <properties>
         <java.version>21</java.version>
-        <jib.version>3.4.3</jib.version>
+        <jib.version>3.4.6</jib.version>
         <liquibase.version>4.22.0</liquibase.version>
 
         <service-dependicies.version>1.0.1</service-dependicies.version>
